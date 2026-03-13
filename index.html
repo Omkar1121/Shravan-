@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History of India</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #fff7e6, #ffe0b2, #e3f2fd);
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff9933, #ffffff, #138808);
+      color: #111;
+      text-align: center;
+      padding: 30px 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    nav {
+      background: #0d47a1;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 14px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd54f;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url('https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.05rem;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #b71c1c;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 18px;
+    }
+
+    .card-content h3 {
+      color: #0d47a1;
+      margin-bottom: 10px;
+    }
+
+    .timeline {
+      margin-top: 20px;
+    }
+
+    .timeline-item {
+      background: white;
+      margin-bottom: 18px;
+      padding: 20px;
+      border-left: 8px solid #ff9933;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+
+    .timeline-item h3 {
+      color: #138808;
+      margin-bottom: 8px;
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .fact-box {
+      background: linear-gradient(135deg, #fff, #f1f8e9);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+
+    .fact-box h3 {
+      color: #e65100;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    footer {
+      background: #1a237e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .hero h2 {
+        font-size: 1.8rem;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>History of India</h1>
+    <p>A colorful journey through India's rich and glorious past</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#ancient">Ancient India</a>
+    <a href="#medieval">Medieval India</a>
+    <a href="#modern">Modern India</a>
+    <a href="#facts">Facts</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Discover the Great Legacy of India</h2>
+    <p>
+      India is one of the world's oldest civilizations, known for its culture, knowledge,
+      empires, religions, freedom struggle, and diversity. Its history is full of achievements,
+      brave rulers, scholars, and movements that shaped the nation.
+    </p>
+  </section>
+
+  <div class="container" id="about">
+    <h2 class="section-title">About Indian History</h2>
+    <div class="card-grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1585135497273-1a86b09fe70e?auto=format&fit=crop&w=900&q=80" alt="Indian culture">
+        <div class="card-content">
+          <h3>Rich Civilization</h3>
+          <p>
+            India has a history of more than 5000 years. The Indus Valley Civilization is one of
+            the earliest urban civilizations in the world, known for city planning, drainage systems,
+            and trade.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1529253355930-ddbe423a2ac7?auto=format&fit=crop&w=900&q=80" alt="Historical monument">
+        <div class="card-content">
+          <h3>Cultural Diversity</h3>
+          <p>
+            India is famous for its languages, traditions, festivals, literature, architecture,
+            and religions. Hinduism, Buddhism, Jainism, and Sikhism all originated in India.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1599661046827-dacde6976548?auto=format&fit=crop&w=900&q=80" alt="Indian flag">
+        <div class="card-content">
+          <h3>Nation of Strength</h3>
+          <p>
+            From ancient kingdoms to independence in 1947, India's story is one of resilience,
+            wisdom, sacrifice, and progress. It continues to inspire the world today.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="ancient">
+    <h2 class="section-title">Ancient India</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Indus Valley Civilization (c. 2500 BCE)</h3>
+        <p>
+          One of the earliest civilizations in the world, located in cities like Harappa and Mohenjo-Daro.
+          It was known for advanced city planning, drainage systems, and trade.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Vedic Period (c. 1500 BCE - 600 BCE)</h3>
+        <p>
+          This period saw the composition of the Vedas, which are the oldest sacred texts of Hinduism.
+          Society, religion, and political systems developed during this time.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Maurya Empire (c. 322 BCE - 185 BCE)</h3>
+        <p>
+          Founded by Chandragupta Maurya, this empire became one of the largest in Indian history.
+          Emperor Ashoka later spread Buddhism and promoted peace after the Kalinga War.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Gupta Empire (c. 320 CE - 550 CE)</h3>
+        <p>
+          Known as the Golden Age of India, this era was famous for progress in science, mathematics,
+          astronomy, literature, and art. Aryabhata and Kalidasa were prominent figures of this period.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="medieval">
+    <h2 class="section-title">Medieval India</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>Delhi Sultanate (1206 CE - 1526 CE)</h3>
+        <p>
+          The Delhi Sultanate introduced new administrative systems, architecture, and cultural influences.
+          It played an important role in shaping medieval Indian society.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Mughal Empire (1526 CE - 1857 CE)</h3>
+        <p>
+          Founded by Babur, the Mughal Empire became one of India's most powerful empires.
+          Akbar, Shah Jahan, and Aurangzeb were major rulers. The Taj Mahal was built during this era.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Rise of Regional Powers</h3>
+        <p>
+          During later medieval times, regional kingdoms such as the Marathas, Rajputs, Vijayanagara Empire,
+          and Sikh rulers became strong and influential in different parts of India.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="modern">
+    <h2 class="section-title">Modern India</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>British Rule</h3>
+        <p>
+          The British East India Company gradually gained control over India. Later, India came under direct
+          British Crown rule. This period had both exploitation and the rise of political awakening.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Freedom Struggle</h3>
+        <p>
+          Many freedom fighters such as Mahatma Gandhi, Subhas Chandra Bose, Bhagat Singh,
+          Jawaharlal Nehru, Sardar Patel, and Rani Lakshmibai contributed greatly to India's independence movement.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Independence - 15 August 1947</h3>
+        <p>
+          India became independent from British rule on 15 August 1947. Jawaharlal Nehru became the first Prime Minister
+          of independent India.
+        </p>
+      </div>
+
+      <div class="timeline-item">
+        <h3>Republic of India - 26 January 1950</h3>
+        <p>
+          India adopted its Constitution on 26 January 1950 and became a republic. Dr. B. R. Ambedkar
+          played a key role in drafting the Constitution.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="facts">
+    <h2 class="section-title">Interesting Facts</h2>
+    <div class="facts">
+      <div class="fact-box">
+        <h3>5000+ Years</h3>
+        <p>India has one of the oldest civilizations in the world.</p>
+      </div>
+
+      <div class="fact-box">
+        <h3>Zero</h3>
+        <p>The concept of zero was developed by Indian mathematicians.</p>
+      </div>
+
+      <div class="fact-box">
+        <h3>Takshashila</h3>
+        <p>One of the world's earliest universities was located in ancient India.</p>
+      </div>
+
+      <div class="fact-box">
+        <h3>Diversity</h3>
+        <p>India is known for its unity in diversity, with many languages and cultures.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Designed with pride for India's glorious history</p>
+  </footer>
+
+</body>
+</html>
